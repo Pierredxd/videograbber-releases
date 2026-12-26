@@ -1,17 +1,17 @@
 {
-    "latestVersionCode":  11,
-    "latestVersionName":  "2.4.0",
+    "latestVersionCode":  12,
+    "latestVersionName":  "2.5.0",
     "minSupportedVersionCode":  7,
     "forceAfterDate":  null,
-    "changelog":  "v2.4.0: Reproductor integrado Media3 (MP4/MKV/WebM/TS/M4A/HLS/DASH + visor de fotos con zoom), rediseno minimalista Obsidian con miniaturas reales, bloqueo de modales Abrir TikTok/app, fix HTTP 403 en YouTube ADAPT (cabeceras nativas + fallback SABR), bloqueo de APIs JSON en TikTok y extraccion exacta del video/titulo activo.",
+    "changelog":  "v2.5.0: Burbuja flotante arrastrable (Opcion 2) + hoja flotante al Compartir sin salir de IG/TikTok/YT (Opcion 1), bloqueo de redirecciones snssdk1233.onelink.me en TikTok (fin de pantalla negra/spinner al deslizar), aislamiento real por elemento video en Reels de Instagram y mejora de sonda/respaldo HLS+SABR en YouTube 403.",
     "sha256":  {
-                   "universal":  "0ca6924e998b6dccee1af2867902b33dccd03704cce272e4dfbc4576eb43b63f",
-                   "arm64-v8a":  "9ddde30b271ce667febea47f0bc7b810f0ed2a8ed8baa1f77268d0403ce21c34",
-                   "armeabi-v7a":  "f4338b08e1a2aa2315fb3864c46d4dec38bb883bbec3e5d9e1267b5a1e79e731"
+                   "universal":  "cb01e58156db9583631365c9f4f4102be05807cab5a22160e0522d3e86e59eae",
+                   "arm64-v8a":  "7bb0febffa419acda3998c754c329f3dae2c4dd23461619e43e6704c1c7b1b0a",
+                   "armeabi-v7a":  "3ffedaf96e8c3eeeeb6fa118b59f2223e55b7905a145b16e4ef0b75ea6b99ac9"
                },
     "apkUrls":  {
-                    "universal":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.4.0/app-universal-release.apk",
-                    "arm64-v8a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.4.0/app-arm64-v8a-release.apk",
-                    "armeabi-v7a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.4.0/app-armeabi-v7a-release.apk"
+                    "universal":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.0/app-universal-release.apk",
+                    "arm64-v8a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.0/app-arm64-v8a-release.apk",
+                    "armeabi-v7a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.0/app-armeabi-v7a-release.apk"
                 }
 }
