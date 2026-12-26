@@ -1,0 +1,17 @@
+{
+    "latestVersionCode":  8,
+    "latestVersionName":  "2.3.0",
+    "minSupportedVersionCode":  7,
+    "forceAfterDate":  null,
+    "changelog":  "Auto-actualizador integrado con verificación SHA-256, ofuscación R8 y firma de release fija.",
+    "sha256":  {
+                   "universal":  "158f54db2b9d95bbc0d754d59408f6a4f37b1e1c72f271ef57c08f831d8d07f7",
+                   "arm64-v8a":  "cfc91d4b17db48b248fa4a04fe705e9e392bc9026e91592d5f6ec28af57d2878",
+                   "armeabi-v7a":  "85cef9ab1ae53d41a01115c8848e756019a7d3ed616039c88e08a0e58b4497dd"
+               },
+    "apkUrls":  {
+                    "universal":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.3.0/app-universal-release.apk",
+                    "arm64-v8a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.3.0/app-arm64-v8a-release.apk",
+                    "armeabi-v7a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.3.0/app-armeabi-v7a-release.apk"
+                }
+}
