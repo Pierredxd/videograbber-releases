@@ -1,17 +1,17 @@
 {
-    "latestVersionCode":  13,
-    "latestVersionName":  "2.5.1",
+    "latestVersionCode":  14,
+    "latestVersionName":  "2.5.2",
     "minSupportedVersionCode":  7,
     "forceAfterDate":  null,
-    "changelog":  "v2.5.1: Auditoria profunda - bloqueo de SSR HTML stale tras deslizar Reels IG/FB, filtro reqStartTs anti-fuga en fetch/XHR, auto-heal completo en Share/Burbuja para YouTube 403 (sin bucle infinito) y limpieza de .part, sonda HLS real (#EXTM3U), pausa automatica del reproductor al salir de la app, soporte URLs // en Erome y whitelist de mirrors xHamster.",
+    "changelog":  "v2.5.2: Revision superprofunda - proteccion TikTok (no ocultar contenedores con video), purga real de PO Token expirado en JS+Kotlin, envio de X-Goog-Visitor-Id/visitorData en YouTube InnerTube, lectura de portapapeles fiable en HyperOS/MIUI/OneUI (burbuja), cancelacion de auto-cierre en ShareOverlayActivity, reset de titulo/canal al deslizar Reels, miniaturas sin frame negro y umbral MP4 24KB.",
     "sha256":  {
-                   "universal":  "17655d727a3f1dfadd4b27a85039e98218242aee320585ad748bb8cfa89bdd99",
-                   "arm64-v8a":  "e1789b16a4b408f4a9ad0a555cb76dc7d7220b20c8058f47ddd55396a7cce57c",
-                   "armeabi-v7a":  "26f5eee73b48314ef35663d61838c2d4094efc18145956f53d5aa81a5c923feb"
+                   "universal":  "89747c362905edf080002396f2ad185b778dd30ecb74c87de86265084e642dfe",
+                   "arm64-v8a":  "9a826fb7621b8428552d6e8473623f43f99cbfb3c418d92aebdea8d689195364",
+                   "armeabi-v7a":  "d4e939928be8e1b3c28e2f1d5d4525982f5ad37f6ad728d62ec08d045f892127"
                },
     "apkUrls":  {
-                    "universal":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.1/app-universal-release.apk",
-                    "arm64-v8a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.1/app-arm64-v8a-release.apk",
-                    "armeabi-v7a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.1/app-armeabi-v7a-release.apk"
+                    "universal":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.2/app-universal-release.apk",
+                    "arm64-v8a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.2/app-arm64-v8a-release.apk",
+                    "armeabi-v7a":  "https://github.com/Pierredxd/videograbber-releases/releases/download/v2.5.2/app-armeabi-v7a-release.apk"
                 }
 }
